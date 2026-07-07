@@ -1,8 +1,8 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "Para Karla ❤️",
-  description: "Felices dos meses mi amor",
+  title: "💖Feliz Aniversario💖",
+  description: "Feliz 2 Aniversario",
 };
 
 export default function RootLayout({

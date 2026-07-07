@@ -14,7 +14,7 @@ export default function LoveButton() {
       <button
         onClick={() => setShow(true)}
       >
-        ❤️ Te Amo ❤️
+        ❤️ TOUCH HERE ❤️
       </button>
 
       {show && (
@@ -22,8 +22,8 @@ export default function LoveButton() {
           <h2>💖 Mi amor, gracias por estos dos meses.</h2>
 
           <p>
-            Espero seguir compartiendo muchos momentos contigo.
-            Gracias por hacer mi vida más bonita.
+            La vida es muy hermosa a tu lado mi amor.
+            De aqui a la luna, hasta el infinito y mas allá.
             ❤️
           </p>
         </>

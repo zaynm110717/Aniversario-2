@@ -11,7 +11,7 @@ export default function Hero() {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 1 }}
       >
-        ❤️ Felices 2 Meses ❤️
+        ❤️ FELIZ 2 MESANIVERSARIO ❤️
       </motion.h1>
 
       <motion.h2
@@ -19,7 +19,7 @@ export default function Hero() {
         animate={{ opacity: 1 }}
         transition={{ delay: .8 }}
       >
-        Para My Darling 💖
+        💖 My Darling 💖
       </motion.h2>
 
       <motion.p

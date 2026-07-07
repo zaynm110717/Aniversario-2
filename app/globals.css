@@ -2,7 +2,7 @@
 
 body{
   margin:0;
-  background:linear-gradient(180deg,#140022,#25003d,#140022);
+  background:linear-gradient(180deg,#e63f74,#c73a5b,#e62f6f);
   color:white;
   font-family:Arial,Helvetica,sans-serif;
 }
@@ -23,17 +23,19 @@ body{
 
 .hero h2{
   color:#ff9de2;
-  margin-top:15px;
+  font-size:40px;
+  margin-top:5px;
 }
 
 .hero p{
   max-width:700px;
   margin-top:25px;
-  font-size:22px;
+  font-size:30px;
 }
 
 .gallery{
 padding:70px 20px;
+font-size:40px;
 text-align:center;
 }
 
@@ -101,6 +103,8 @@ opacity:.8;
 
 padding:60px;
 
+font-size:22px;
+
 text-align:center;
 
 }
@@ -135,7 +139,7 @@ transform:scale(1.05);
 
 margin-top:20px;
 
-font-size:40px;
+font-size:24px;
 
 animation:float 2s infinite alternate;
 
@@ -171,7 +175,7 @@ z-index:-1;
 .heart{
 position:absolute;
 bottom:-50px;
-font-size:24px;
+font-size:40px;
 animation:subir linear infinite;
 opacity:.6;
 }
@@ -216,7 +220,7 @@ font-size:42px;
 }
 
 .letter{
-font-size:18px;
+font-size:30px;
 padding:25px;
 }
 
@@ -238,7 +242,7 @@ padding:60px 20px;
 
 margin-top:20px;
 
-background:#8a2be2;
+background:#5b62c4;
 
 color:white;
 
@@ -264,6 +268,8 @@ transform:scale(1.05);
 
 .footer{
 
+font-size:40px;
+
 padding:80px 20px;
 
 text-align:center;
@@ -276,6 +282,8 @@ margin-top:50px;
 
 .footer h2{
 
+font-size:40px;
+
 color:#ff8bd8;
 
 margin-bottom:20px;
@@ -284,7 +292,7 @@ margin-bottom:20px;
 
 .footer p{
 
-font-size:20px;
+font-size:30px;
 
 line-height:1.8;
 
@@ -298,7 +306,7 @@ margin:auto;
 
 margin-top:30px;
 
-font-size:32px;
+font-size:50px;
 
 color:#ff4fa8;
 

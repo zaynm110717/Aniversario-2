@@ -1,7 +1,7 @@
 "use client";
 
 export default function Background() {
-  const hearts = Array.from({ length: 25 });
+  const hearts = Array.from({ length: 30 });
 
   return (
     <div className="background">
@@ -15,7 +15,8 @@ export default function Background() {
             animationDuration: `${6 + Math.random() * 6}s`,
           }}
         >
-          ❤️
+          🌷
+          
         </span>
       ))}
     </div>

@@ -8,6 +8,12 @@ const fotos = [
   "/images/foto3.jpg",
   "/images/foto4.jpg",
   "/images/foto5.jpg",
+  "/images/foto6.jpg",
+  "/images/foto7.jpg",
+  "/images/foto8.jpg",
+  "/images/foto9.jpg",
+  "/images/foto10.jpg",
+
 ];
 
 export default function Gallery() {

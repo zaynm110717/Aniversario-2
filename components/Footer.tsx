@@ -4,11 +4,11 @@ export default function Footer() {
 
     <footer className="footer">
 
-      <h2>❤️ Gracias por estos dos meses ❤️</h2>
+      <h2>❤️ Gracias mi amor ❤️</h2>
 
       <p>
 
-        Karla...
+        My Darling...
 
         <br /><br />
 
@@ -16,16 +16,16 @@ export default function Footer() {
 
         Gracias por cada momento.
 
-        Gracias por existir.
+        Gracias por estar a mi lado.
 
         <br /><br />
 
-        Espero que este sea solo el comienzo de una historia llena de amor.
+        Juntos tú y yo contra el mundo.
 
       </p>
 
       <h3>
-        Te amo muchísimo 💖
+        💖 Te amo muchísimo 💖
       </h3>
 
     </footer>
